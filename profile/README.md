@@ -4,10 +4,11 @@
 [![API Status](https://img.shields.io/badge/API-Online-brightgreen)](https://allratestoday.com/status)
 [![License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/AllRates-Today/exchange-rates-api/blob/main/LICENSE)
 
-**[AllRatesToday](https://allratestoday.com/)** serves two kinds of exchange rate, because reporting and pricing need different numbers:
+**[AllRatesToday](https://allratestoday.com/)** serves three kinds of exchange rate, because reporting, pricing and remittance need different numbers:
 
 - **Mid-market rates** for 160+ currencies — fetched live on every request, no markup and no spread.
 - **Official rates** from **[130+ central banks and tax authorities](https://allratestoday.com/central-bank-rates-api/institutions/)** — the fixed, citable numbers that tax filings, customs declarations, audits, and compliant invoicing require.
+- **Commercial bank rates** — the live buy and sell boards of **[1,219 commercial banks in 124 countries](https://allratestoday.com/bank-exchange-rate-api/)** (SBI, HSBC, DBS, Emirates NBD, Bank of America, Deutsche Bank and more), each with its spread and the official central bank rate. [Bank codes](https://allratestoday.com/bank-exchange-rate-api/bank-codes/) · [npm](https://www.npmjs.com/package/bank-exchange-rates)
 
 ## 🏁 Quick start — no key needed
 
