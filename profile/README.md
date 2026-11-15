@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/AllRates-Today/central-bank-exchange-rates/mai
 
 → [**central-bank-exchange-rates**](https://github.com/AllRates-Today/central-bank-exchange-rates) — [130+ institutions](https://allratestoday.com/central-bank-rates-api/institutions/) as daily JSON and CSV, refreshed four times a day.
 
-→ [**bank-exchange-rates**](https://github.com/AllRates-Today/bank-exchange-rates) ([npm](https://www.npmjs.com/package/bank-exchange-rates)) — live buy and sell rates from [1,200+ commercial banks](https://allratestoday.com/bank-exchange-rate-api/) in 120+ countries, with spread and the official central bank rate.
+→ [**bank-exchange-rates**](https://github.com/AllRates-Today/bank-exchange-rates) ([npm](https://www.npmjs.com/package/bank-exchange-rates)) — live buy and sell rates from [1,200+ commercial banks](https://allratestoday.com/bank-exchange-rate-api/) in 120+ countries, with spread and the official central bank rate. MCP server for AI agents: [**bank-exchange-rates-mcp**](https://github.com/AllRates-Today/bank-exchange-rates-mcp).
 
 → [**free-exchange-rate-api**](https://github.com/AllRates-Today/free-exchange-rate-api) — every keyless endpoint in one page: open central-bank tables, Frankfurter/Fixer/exchangeratesapi/exchangerate.host drop-ins, CDN JSON, hosted MCP.
 
