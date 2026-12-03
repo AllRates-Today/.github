@@ -7,7 +7,7 @@
 **[AllRatesToday](https://allratestoday.com/)** serves three kinds of exchange rate, because reporting, pricing and remittance need different numbers:
 
 - **Mid-market rates** for 160+ currencies — fetched live on every request, no markup and no spread.
-- **Official rates** from **[138 central banks and 66 tax and customs authorities](https://allratestoday.com/central-bank-rates-api/institutions/)** — the fixed, citable numbers that tax filings, customs declarations, audits, and compliant invoicing require.
+- **Official rates** from **[141 central banks and 68 tax and customs authorities](https://allratestoday.com/central-bank-rates-api/institutions/)** — the fixed, citable numbers that tax filings, customs declarations, audits, and compliant invoicing require.
 - **Commercial bank rates** — the live buy and sell boards of **[1,223 commercial banks in 124 countries](https://allratestoday.com/bank-exchange-rate-api/)** (SBI, HSBC, DBS, Emirates NBD, Bank of America, Deutsche Bank and more), each with its spread and the official central bank rate. [Bank codes](https://allratestoday.com/bank-exchange-rate-api/bank-codes/) · [npm](https://www.npmjs.com/package/bank-exchange-rates)
 
 ## 🏁 Quick start — no key needed
@@ -54,7 +54,7 @@ Click **Use this template** and you have a working app in a minute. All of them 
 
 Tax filings, customs declarations, audits, statutory accounts and invoicing rules in most countries don't ask what the market said — they require **the official rate published by the central bank** for a given date. That number is fixed, citable, and never changes after publication. This API serves those tables.
 
-**[138 central banks and 66 tax and customs authorities](https://allratestoday.com/central-bank-rates-api/institutions/)**, over **8 million published rates**, the oldest reaching back to **1914**.
+**[141 central banks and 68 tax and customs authorities](https://allratestoday.com/central-bank-rates-api/institutions/)**, over **8 million published rates**, the oldest reaching back to **1914**.
 
 ```bash
 # The ECB's latest published table — one pair from it
